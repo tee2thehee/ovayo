@@ -21,6 +21,14 @@
       return;
     }
 
+    // Accept "glowspa.com" as well as full links; leave Instagram handles alone.
+    const link = form.elements.link;
+    if (link) {
+      let value = link.value.trim();
+      if (value && !/^https?:\/\//i.test(value) && !value.startsWith('@')) value = 'https://' + value;
+      link.value = value;
+    }
+
     submitButton.disabled = true;
     status.textContent = 'Sending…';
     status.style.color = '#676C74';
