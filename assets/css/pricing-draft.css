@@ -1,0 +1,568 @@
+/* Pricing draft only: reuse OVAYO's existing type, colors, cards and controls. */
+.pricing-experience {
+  scroll-margin-top: 92px;
+}
+
+.pricing-experience .pricing-intro {
+  padding-bottom: 30px;
+}
+
+.pricing-experience .pricing-value.section-head {
+  align-items: start;
+  gap: 48px;
+  margin-bottom: 40px;
+}
+
+.pricing-experience .pricing-value .h2 {
+  max-width: 700px;
+}
+
+.pricing-experience .pricing-value-copy {
+  min-width: 0;
+  padding-top: 3px;
+}
+
+.pricing-experience .pricing-value-copy .lead {
+  font-size: clamp(17px, 1.6vw, 20px);
+  line-height: 1.55;
+}
+
+.pricing-experience .pricing-value-copy .lead + .lead {
+  margin-top: 15px;
+}
+
+.pricing-experience .service-selector > .h2 {
+  font-size: clamp(28px, 3vw, 42px);
+  line-height: 1.08;
+}
+
+.pricing-experience .pricing-choices {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 26px;
+  align-items: stretch;
+}
+
+.pricing-experience .service-choice {
+  min-width: 0;
+  min-height: 235px;
+}
+
+.pricing-experience .service-choice .eyebrow {
+  margin-bottom: 14px;
+  font-size: 12px;
+}
+
+.pricing-experience .service-choice .package-name {
+  line-height: 1.16;
+}
+
+.pricing-experience .service-choice .package-outcome {
+  min-height: 0;
+  margin-top: 12px;
+}
+
+.pricing-experience .service-choice .package-link {
+  padding-top: 24px;
+}
+
+.pricing-experience .pricing-service,
+.pricing-experience .pricing-other,
+.pricing-experience .pricing-faq,
+.pricing-experience .pricing-final {
+  scroll-margin-top: 92px;
+}
+
+.pricing-experience .pricing-service {
+  padding-top: 36px;
+  padding-bottom: 40px;
+}
+
+.pricing-experience .pricing-service .section-head {
+  margin-bottom: 28px;
+}
+
+.pricing-experience .pricing-service .section-head > *,
+.pricing-experience .pricing-other .section-head > * {
+  min-width: 0;
+}
+
+.pricing-experience .pricing-grid {
+  gap: 18px;
+  margin-top: 28px;
+}
+
+.pricing-experience .pricing-grid--social {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.pricing-experience .price-card {
+  min-width: 0;
+}
+
+.pricing-experience .price-card .package-name {
+  line-height: 1.15;
+  overflow-wrap: break-word;
+}
+
+.pricing-experience .package-outcome {
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.pricing-experience .price {
+  flex-wrap: wrap;
+  gap: 8px;
+  row-gap: 10px;
+  min-width: 0;
+  line-height: 1.25;
+}
+
+.pricing-experience .price-prefix {
+  font-size: 14px;
+  font-weight: 650;
+  color: var(--muted);
+}
+
+.pricing-experience .featured .price-prefix {
+  color: rgba(255,255,255,.72);
+}
+
+.pricing-experience .price strong {
+  white-space: nowrap;
+}
+
+.pricing-experience .price small {
+  font-size: 14px;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+.pricing-experience .best-for {
+  font-size: 12px;
+}
+
+.pricing-experience .package-list {
+  font-size: 14px;
+  line-height: 1.55;
+  gap: 11px;
+}
+
+.pricing-experience .package-list li {
+  min-width: 0;
+}
+
+.pricing-experience .package-note {
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.pricing-experience .package-promise {
+  margin-top: 18px;
+  font-size: 18px;
+  font-weight: 760;
+  letter-spacing: -.02em;
+  line-height: 1.4;
+}
+
+.pricing-experience .package-link {
+  gap: 16px;
+  min-height: 44px;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.pricing-experience .package-link > span {
+  flex: 0 0 auto;
+}
+
+.pricing-experience .pricing-main-pick {
+  border-color: var(--blue);
+}
+
+.pricing-experience .badge {
+  font-size: 12px;
+}
+
+.pricing-experience .pricing-footnote {
+  max-width: 1000px;
+  margin-top: 22px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.pricing-experience .pricing-other {
+  padding-top: 40px;
+  padding-bottom: 44px;
+}
+
+.pricing-experience .pricing-other > .container > .section-head {
+  margin-bottom: 32px;
+}
+
+.pricing-experience .pricing-accordions {
+  border-top: 1px solid var(--line);
+}
+
+.pricing-experience .pricing-service-accordion {
+  border-bottom: 1px solid var(--line);
+  scroll-margin-top: 92px;
+}
+
+.pricing-experience .pricing-service-summary {
+  display: list-item;
+  list-style-position: inside;
+  padding: 24px 2px;
+  cursor: pointer;
+  line-height: 1.5;
+}
+
+.pricing-experience .pricing-service-summary::marker {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.pricing-experience .pricing-service-summary::after {
+  display: block;
+  clear: both;
+  content: "";
+}
+
+.pricing-experience .pricing-service-summary .package-name {
+  display: inline;
+  margin-left: 6px;
+  font-size: 23px;
+  line-height: 1.3;
+}
+
+.pricing-experience .pricing-summary-price {
+  float: right;
+  margin-left: 24px;
+  padding-top: 4px;
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 650;
+  line-height: 1.6;
+}
+
+.pricing-experience .pricing-service-summary:hover .package-name {
+  color: var(--blue);
+}
+
+.pricing-experience .pricing-service-detail {
+  padding: 7px 0 32px;
+}
+
+.pricing-experience .pricing-service-detail .eyebrow {
+  font-size: 12px;
+  margin-bottom: 12px;
+}
+
+.pricing-experience .pricing-service-detail > .h2 {
+  max-width: 800px;
+  font-size: clamp(30px, 3.6vw, 48px);
+  line-height: 1.07;
+}
+
+.pricing-experience .pricing-service-detail > .lead {
+  margin-top: 12px;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.pricing-experience .pricing-service-detail .pricing-grid {
+  margin-top: 24px;
+}
+
+.pricing-experience .pricing-grid > .price-card:only-child {
+  grid-column: 1 / -1;
+  width: min(100%, 620px);
+  justify-self: center;
+  min-height: 0;
+}
+
+.pricing-experience .pricing-service-detail > .pricing-footnote {
+  margin-top: 18px;
+}
+
+.pricing-experience .pricing-faq {
+  padding-top: 32px;
+  padding-bottom: 40px;
+}
+
+.pricing-experience .pricing-faq-list {
+  border-top: 1px solid var(--line);
+  margin-top: 28px;
+}
+
+.pricing-experience .pricing-faq-item {
+  border-bottom: 1px solid var(--line);
+}
+
+.pricing-experience .pricing-faq-item > summary {
+  cursor: pointer;
+  padding: 20px 0;
+  font-size: 18px;
+  font-weight: 760;
+  line-height: 1.45;
+}
+
+.pricing-experience .pricing-faq-item > p,
+.pricing-experience .pricing-faq-item > div {
+  max-width: 850px;
+  padding: 0 0 20px;
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--muted);
+}
+
+.pricing-experience .pricing-final {
+  padding-top: 28px;
+}
+
+.pricing-experience .pricing-final-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 32px;
+}
+
+.pricing-experience .pricing-final-inner .h2 {
+  font-size: clamp(34px, 4.2vw, 56px);
+  line-height: 1.04;
+}
+
+.pricing-experience .pricing-final-inner .lead {
+  max-width: 660px;
+  margin-top: 16px;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.pricing-experience .pricing-final-inner .btn {
+  flex: 0 0 auto;
+}
+
+.pricing-experience :is(a, summary, button):focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 5px;
+}
+
+@media (max-width: 1100px) {
+  .pricing-experience .pricing-value.section-head {
+    gap: 32px;
+  }
+
+  .pricing-experience .pricing-choices {
+    gap: 14px;
+  }
+
+  .pricing-experience .service-choice {
+    padding: 24px;
+  }
+
+  .pricing-experience .service-choice .package-name {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 900px) {
+  .pricing-experience .pricing-choices {
+    grid-template-columns: 1fr;
+  }
+
+  .pricing-experience .service-choice {
+    min-height: 0;
+  }
+
+  .pricing-experience .service-choice .package-outcome {
+    max-width: 600px;
+  }
+
+  .pricing-experience .service-choice .package-link {
+    align-self: flex-start;
+    min-width: 210px;
+  }
+
+  .pricing-experience .pricing-final-inner {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 680px) {
+  .pricing-experience,
+  .pricing-experience .pricing-service,
+  .pricing-experience .pricing-other,
+  .pricing-experience .pricing-faq,
+  .pricing-experience .pricing-final,
+  .pricing-experience .pricing-service-accordion {
+    scroll-margin-top: 90px;
+  }
+
+  .pricing-experience .pricing-intro {
+    padding-bottom: 22px;
+  }
+
+  .pricing-experience .pricing-value.section-head {
+    grid-template-columns: 1fr;
+    gap: 22px;
+    margin-bottom: 32px;
+  }
+
+  .pricing-experience .pricing-value-copy {
+    padding-top: 0;
+  }
+
+  .pricing-experience .pricing-value-copy .lead {
+    font-size: 17px;
+  }
+
+  .pricing-experience .pricing-value-copy .lead + .lead {
+    margin-top: 12px;
+  }
+
+  .pricing-experience .pricing-choices {
+    margin-top: 22px;
+  }
+
+  .pricing-experience .service-choice {
+    padding: 24px;
+  }
+
+  .pricing-experience .pricing-service {
+    padding-top: 28px;
+    padding-bottom: 28px;
+  }
+
+  .pricing-experience .pricing-service .section-head {
+    margin-bottom: 24px;
+  }
+
+  .pricing-experience .pricing-grid--social {
+    grid-template-columns: 1fr;
+  }
+
+  .pricing-experience .pricing-grid {
+    gap: 22px;
+    margin-top: 24px;
+  }
+
+  .pricing-experience .price-card {
+    min-height: 0;
+  }
+
+  .pricing-experience .price {
+    margin-top: 20px;
+  }
+
+  .pricing-experience .price strong {
+    font-size: 43px;
+  }
+
+  .pricing-experience .price small {
+    font-size: 13px;
+  }
+
+  .pricing-experience .package-outcome {
+    min-height: 0;
+  }
+
+  .pricing-experience .package-list {
+    gap: 10px;
+  }
+
+  .pricing-experience .package-link {
+    padding-top: 22px;
+  }
+
+  .pricing-experience .pricing-footnote {
+    margin-top: 18px;
+  }
+
+  .pricing-experience .pricing-other {
+    padding-top: 30px;
+    padding-bottom: 30px;
+  }
+
+  .pricing-experience .pricing-other > .container > .section-head {
+    margin-bottom: 26px;
+  }
+
+  .pricing-experience .pricing-service-summary {
+    padding-top: 20px;
+    padding-bottom: 20px;
+  }
+
+  .pricing-experience .pricing-service-summary .package-name {
+    font-size: 21px;
+  }
+
+  .pricing-experience .pricing-summary-price {
+    float: none;
+    display: block;
+    margin-top: 6px;
+    margin-left: 24px;
+    padding-top: 0;
+    font-size: 14px;
+  }
+
+  .pricing-experience .pricing-service-detail {
+    padding-bottom: 26px;
+  }
+
+  .pricing-experience .pricing-service-detail > .h2 {
+    font-size: 32px;
+  }
+
+  .pricing-experience .pricing-faq {
+    padding-top: 26px;
+    padding-bottom: 28px;
+  }
+
+  .pricing-experience .pricing-faq-item > summary {
+    padding: 18px 0;
+    font-size: 17px;
+  }
+
+  .pricing-experience .pricing-final {
+    padding-top: 24px;
+  }
+
+  .pricing-experience .pricing-final-inner {
+    gap: 24px;
+  }
+
+  .pricing-experience .pricing-final-inner .btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 359px) {
+  .pricing-experience .price-card {
+    padding: 22px;
+  }
+
+  .pricing-experience .price {
+    column-gap: 6px;
+  }
+
+  .pricing-experience .price strong {
+    font-size: 40px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pricing-experience :is(a, button, summary) {
+    transition: none;
+  }
+}
+
+.pricing-experience .pricing-grid--single { grid-template-columns: minmax(0, 1fr); }
+.pricing-experience .price-callout { display:flex; align-items:center; justify-content:space-between; gap:24px; margin-top:22px; padding:20px 0; border-top:1px solid var(--line); }
+.pricing-experience .price-callout p { display:flex; flex-wrap:wrap; gap:8px 18px; font-size:16px; }
+.pricing-experience .price-callout p span { color:var(--muted); }
+.pricing-experience .price-callout .package-link { margin-top:0; padding-top:0; }
+@media (max-width:680px) { .pricing-experience .price-callout { flex-direction:column; align-items:flex-start; gap:12px; } }
