@@ -28,7 +28,7 @@
     const navigation = document.getElementById('navLinks');
     navigation?.querySelectorAll('a').forEach(link => {
       const href = link.getAttribute('href');
-      if (href === '#pricing' || href === 'index.html#pricing') {
+      if (href === '#pricing' || href === 'index.html#pricing' || href === 'pricing.html') {
         link.setAttribute('aria-current', 'location');
       } else {
         link.removeAttribute('aria-current');

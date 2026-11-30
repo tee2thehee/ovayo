@@ -14,8 +14,12 @@
   <link rel="stylesheet" href="assets/css/hero-reels.css?v=six-20261125" />
   <script src="assets/js/hero-reels.js?v=six-20261125" defer></script>
   <link rel="stylesheet" href="assets/css/home-work.css?v=industry-photos-20261125b" />
-  <link rel="stylesheet" href="assets/css/pricing-draft.css?v=20261130a" />
-  <script src="assets/js/pricing-draft.js?v=20261130a" defer></script>
+  <link rel="stylesheet" href="assets/css/services-modal.css?v=20261130a" />
+  <script src="assets/js/services-modal.js?v=20261130a" defer></script>
+  <script>
+    // Old pricing links (#pricing, #one-time-pricing…) now live on pricing.html
+    (function(){var h=location.hash;if(h==='#pricing'||h.indexOf('#pricing-')===0&&h!=='#pricing-teaser'||h==='#one-time-pricing'||h==='#additional-services'){location.replace('pricing.html'+(h==='#pricing'?'':h));}})();
+  </script>
 </head>
 <body data-page="home">
   <header class="site-header">
@@ -27,7 +31,7 @@
       <nav id="navLinks" class="nav-links">
         <a href="#top" aria-current="page">Home</a>
         <a href="work.html">Work</a>
-        <a href="#pricing">Pricing</a>
+        <a href="pricing.html">Pricing</a>
         <a href="#checkup">Contact</a>
       </nav>
 
@@ -182,72 +186,136 @@ We help dental practices, med spas, and remodeling companies turn their expertis
         </div>
 
         <div class="services-grid">
-          <article class="service-card">
+          <article class="service-card" data-service-open="svc-video" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Video Marketing &amp; Social Media: view details">
             <span class="service-number">01</span>
             <div class="service-content">
               <div class="service-kicker">STAY VISIBLE</div>
-              <h3>Video Marketing & Social Media</h3>
+              <h3>Video Marketing &amp; Social Media</h3>
               <p>Show what you do through better videos and consistent social content.</p>
-              <ul class="service-list">
-                <li>Video production & editing</li>
-                <li>Social posts, Reels & photos</li>
-                <li>Content planning & captions</li>
-                <li>Facebook, Instagram & TikTok management</li>
-                <li>Publishing & monthly reports</li>
-              </ul>
+              <span class="service-more">View details <span aria-hidden="true">+</span></span>
             </div>
           </article>
 
-          <article class="service-card">
+          <article class="service-card" data-service-open="svc-web" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Website Development: view details">
             <span class="service-number">02</span>
             <div class="service-content">
               <div class="service-kicker">MAKE IT EASY TO CONNECT</div>
               <h3>Website Development</h3>
               <p>Turn your website into a professional first impression that drives action.</p>
-              <ul class="service-list">
-                <li>Custom web design</li>
-                <li>Contact Forms &amp; Lead Capture</li>
-                <li>Website Speed &amp; Security</li>
-                <li>Website Launch</li>
-                <li>Technical Support</li>
-              </ul>
+              <span class="service-more">View details <span aria-hidden="true">+</span></span>
             </div>
           </article>
 
-          <article class="service-card">
+          <article class="service-card" data-service-open="svc-seo" tabindex="0" role="button" aria-haspopup="dialog" aria-label="SEO & Google: view details">
             <span class="service-number">03</span>
             <div class="service-content">
               <div class="service-kicker">GET FOUND ON GOOGLE</div>
               <h3>SEO &amp; Google</h3>
               <p>Help more potential customers discover your business online.</p>
-              <ul class="service-list">
-                <li>Drive More Calls, Leads & Inquiries</li>
-                <li>Target Customers in Your Service Areas</li>
-                <li>Improve Your Google Search Visibility</li>
-                <li>Improve Visibility on Google Maps</li>
-                <li>Services depend on your selected package or project. Advertising spend is separate.</li>
-              </ul>
+              <span class="service-more">View details <span aria-hidden="true">+</span></span>
             </div>
           </article>
 
-          <article class="service-card">
+          <article class="service-card" data-service-open="svc-brand" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Branding: view details">
             <span class="service-number">04</span>
             <div class="service-content">
               <div class="service-kicker">BUILD YOUR BRAND</div>
               <h3>Branding</h3>
               <p>Create a professional, memorable brand that stands out.</p>
-              <ul class="service-list">
-                <li>Custom Logo Design</li>
-                <li>Brand Colors, Fonts & Visual Style</li>
-                <li>Business Cards & Marketing Materials</li>
-                <li>Consistent Branding Across Website & Social Media</li>
-                <li>Brand Guidelines for Future Use</li>
-              </ul>
+              <span class="service-more">View details <span aria-hidden="true">+</span></span>
             </div>
           </article>
         </div>
       </div>
     </section>
+
+    <dialog class="service-dialog" id="svc-video" aria-labelledby="svc-video-title">
+      <div class="service-dialog-inner">
+        <button class="service-dialog-close" type="button" aria-label="Close" data-service-close>✕</button>
+        <div class="service-kicker">STAY VISIBLE</div>
+        <h3 id="svc-video-title">Video Marketing &amp; Social Media</h3>
+        <p class="service-dialog-lead">Show what you do through better videos and consistent social content.</p>
+        <h4>What's included</h4>
+        <ul class="service-dialog-list">
+          <li>Video production &amp; editing</li>
+          <li>Social posts, Reels &amp; photos</li>
+          <li>Content planning &amp; captions</li>
+          <li>Facebook, Instagram &amp; TikTok management</li>
+          <li>Publishing &amp; monthly reports</li>
+        </ul>
+        <h4>Who it's for</h4>
+        <p>Practices and local businesses that want a steady flow of trust-building content without managing it themselves.</p>
+        <div class="service-dialog-actions">
+          <a class="btn btn-primary" href="pricing.html#pricing-editing">See video & social pricing →</a>
+          <a class="btn btn-ghost" href="#checkup" data-service-close>Get a free checkup</a>
+        </div>
+      </div>
+    </dialog>
+    <dialog class="service-dialog" id="svc-web" aria-labelledby="svc-web-title">
+      <div class="service-dialog-inner">
+        <button class="service-dialog-close" type="button" aria-label="Close" data-service-close>✕</button>
+        <div class="service-kicker">MAKE IT EASY TO CONNECT</div>
+        <h3 id="svc-web-title">Website Development</h3>
+        <p class="service-dialog-lead">Turn your website into a professional first impression that drives action.</p>
+        <h4>What's included</h4>
+        <ul class="service-dialog-list">
+          <li>Custom web design</li>
+          <li>Contact forms &amp; lead capture</li>
+          <li>Website speed &amp; security</li>
+          <li>Website launch</li>
+          <li>Technical support</li>
+        </ul>
+        <h4>Who it's for</h4>
+        <p>Businesses with an outdated site, or no site, that need visitors to call, book or request a quote.</p>
+        <div class="service-dialog-actions">
+          <a class="btn btn-primary" href="pricing.html#pricing-websites">See website pricing →</a>
+          <a class="btn btn-ghost" href="#checkup" data-service-close>Get a free checkup</a>
+        </div>
+      </div>
+    </dialog>
+    <dialog class="service-dialog" id="svc-seo" aria-labelledby="svc-seo-title">
+      <div class="service-dialog-inner">
+        <button class="service-dialog-close" type="button" aria-label="Close" data-service-close>✕</button>
+        <div class="service-kicker">GET FOUND ON GOOGLE</div>
+        <h3 id="svc-seo-title">SEO &amp; Google</h3>
+        <p class="service-dialog-lead">Help more potential customers discover your business online.</p>
+        <h4>What's included</h4>
+        <ul class="service-dialog-list">
+          <li>Drive more calls, leads &amp; inquiries</li>
+          <li>Target customers in your service areas</li>
+          <li>Improve your Google search visibility</li>
+          <li>Improve visibility on Google Maps</li>
+        </ul>
+        <h4>Who it's for</h4>
+        <p>Local businesses that want to show up when nearby customers search. Services depend on your package; ad spend is separate.</p>
+        <div class="service-dialog-actions">
+          <a class="btn btn-primary" href="pricing.html#pricing-local-seo">See SEO & Google pricing →</a>
+          <a class="btn btn-ghost" href="#checkup" data-service-close>Get a free checkup</a>
+        </div>
+      </div>
+    </dialog>
+    <dialog class="service-dialog" id="svc-brand" aria-labelledby="svc-brand-title">
+      <div class="service-dialog-inner">
+        <button class="service-dialog-close" type="button" aria-label="Close" data-service-close>✕</button>
+        <div class="service-kicker">BUILD YOUR BRAND</div>
+        <h3 id="svc-brand-title">Branding</h3>
+        <p class="service-dialog-lead">Create a professional, memorable brand that stands out.</p>
+        <h4>What's included</h4>
+        <ul class="service-dialog-list">
+          <li>Custom logo design</li>
+          <li>Brand colors, fonts &amp; visual style</li>
+          <li>Business cards &amp; marketing materials</li>
+          <li>Consistent branding across website &amp; social media</li>
+          <li>Brand guidelines for future use</li>
+        </ul>
+        <h4>Who it's for</h4>
+        <p>New or growing businesses that want to look consistent and credible everywhere customers find them.</p>
+        <div class="service-dialog-actions">
+          <a class="btn btn-primary" href="pricing.html#pricing-branding">See branding pricing →</a>
+          <a class="btn btn-ghost" href="#checkup" data-service-close>Get a free checkup</a>
+        </div>
+      </div>
+    </dialog>
 
     <section class="section" id="work">
       <div class="container">
@@ -369,235 +437,17 @@ We help dental practices, med spas, and remodeling companies turn their expertis
       </div>
     </section>
 
-<section class="pricing-experience" id="pricing" aria-labelledby="pricing-heading">
-  <div class="section pricing pricing-intro">
-    <div class="container">
-      <div class="pricing-value section-head">
-        <div><div class="eyebrow">WORK WITH OVAYO</div><h2 class="h2" id="pricing-heading">Great Work Deserves<br>to Be Seen.</h2></div>
-        <div class="pricing-value-copy"><p class="lead">We turn your expertise into professional videos and content that help customers understand your business, build trust, and take the next step.</p><p class="lead">From video production to social media, branding, websites, and digital marketing — we help your business show up at its best.</p></div>
+<section class="section pricing-teaser" id="pricing-teaser" aria-labelledby="pricing-teaser-heading">
+  <div class="container">
+    <div class="pricing-teaser-band">
+      <div>
+        <div class="eyebrow">Pricing</div>
+        <h2 class="h2" id="pricing-teaser-heading">Clear pricing. No surprises.</h2>
+        <p class="lead">See packages for video, social, branding, websites and local growth.</p>
       </div>
-      <div class="service-selector" aria-labelledby="service-selector-heading"><h3 class="h2" id="service-selector-heading">Choose How We Can Help.</h3><div class="pricing-choices"><article class="price-card service-choice"><div class="eyebrow">HAVE FOOTAGE?</div><h4 class="package-name">You Film. We Edit.</h4><p class="package-outcome">Turn your existing footage into polished, ready-to-post videos.</p><a class="package-link" href="#pricing-editing">Explore Video Editing<span aria-hidden="true">→</span></a></article>
-<article class="price-card service-choice"><div class="eyebrow">NEED FILMING?</div><h4 class="package-name">We Plan. Film. Edit.</h4><p class="package-outcome">Professional on-site video production, from planning to final delivery.</p><a class="package-link" href="#pricing-production">Explore Video Production<span aria-hidden="true">→</span></a></article>
-<article class="price-card service-choice"><div class="eyebrow">NEED MORE SUPPORT?</div><h4 class="package-name">Build Your Digital Presence.</h4><p class="package-outcome">Social media, branding, websites, and digital marketing.</p><a class="package-link" href="#pricing-other">Explore Other Services<span aria-hidden="true">→</span></a></article></div></div>
+      <a class="btn btn-primary" href="pricing.html">See Pricing →</a>
     </div>
   </div>
-  <section class="section pricing pricing-service" id="pricing-editing" aria-labelledby="heading-pricing-editing">
-      <div class="container">
-        <div class="section-head"><div><div class="eyebrow">01 · VIDEO EDITING</div><h3 class="h2" id="heading-pricing-editing">You Film. We Edit.</h3></div><p class="lead">Professional short-form videos from footage you already have.</p></div>
-        <div class="pricing-grid pricing-grid--social"><article class="price-card" id="package-edit-starter" aria-labelledby="name-edit-starter">
-
-      <h4 class="package-name" id="name-edit-starter">Edit Starter</h4>
-      <p class="package-outcome">Best for: Getting started with weekly video content.</p>
-      <div class="price"><strong>$399</strong><small>/month</small></div>
-
-      <div class="best-for">Included</div>
-      <ul class="package-list"><li>4 edited short videos/month</li><li>Client-provided footage</li><li>Subtitles &amp; branded text</li><li>Vertical Reels / Shorts format</li><li>1 revision round/video</li></ul>
-
-      <a class="package-link" href="#checkup" data-pricing-package="Edit Starter">Choose Edit Starter<span aria-hidden="true">→</span></a>
-    </article>
-<article class="price-card" id="package-edit-growth" aria-labelledby="name-edit-growth">
-
-      <h4 class="package-name" id="name-edit-growth">Edit Growth</h4>
-      <p class="package-outcome">Best for: Businesses ready to post more consistently.</p>
-      <div class="price"><strong>$749</strong><small>/month</small></div>
-
-      <div class="best-for">Included</div>
-      <ul class="package-list"><li>8 edited short videos/month</li><li>Client-provided footage</li><li>Monthly content ideas</li><li>Subtitles &amp; branded text</li><li>Caption suggestions</li><li>1 revision round/video</li></ul>
-
-      <a class="package-link" href="#checkup" data-pricing-package="Edit Growth">Choose Edit Growth<span aria-hidden="true">→</span></a>
-    </article></div><p class="pricing-footnote">Filming and social media publishing are not included.</p>
-      </div>
-    </section>
-  <section class="section pricing pricing-service" id="pricing-production" aria-labelledby="heading-pricing-production">
-      <div class="container">
-        <div class="section-head"><div><div class="eyebrow">02 · VIDEO PRODUCTION</div><h3 class="h2" id="heading-pricing-production">We Plan. We Film. We Edit.</h3></div><p class="lead">Professional video content without managing the production yourself.</p></div>
-        <div class="pricing-grid pricing-grid--social"><article class="price-card" id="package-video-shoot" aria-labelledby="name-video-shoot">
-
-      <h4 class="package-name" id="name-video-shoot">Video Shoot</h4>
-      <p class="package-outcome">Best for: Testing professional video production.</p>
-      <div class="price"><span class="price-prefix">From</span><strong>$1,890</strong><small>one-time</small></div>
-
-      <div class="best-for">Included</div>
-      <ul class="package-list"><li>1 filming session, up to 2 hours</li><li>2 edited short videos</li><li>Creative brief &amp; shot list</li><li>Subtitles &amp; branded text</li><li>1 revision round/video</li></ul>
-
-      <a class="package-link" href="#checkup" data-pricing-package="Video Shoot">Request a Video Shoot<span aria-hidden="true">→</span></a>
-    </article>
-<article class="price-card featured pricing-main-pick" id="package-monthly-video-partner" aria-labelledby="name-monthly-video-partner">
-      <div class="badge">OUR PICK</div>
-      <h4 class="package-name" id="name-monthly-video-partner">Monthly Video Partner</h4>
-      <p class="package-outcome">Best for: Businesses that want consistent professional videos.</p>
-      <div class="price"><span class="price-prefix">From</span><strong>$2,790</strong><small>/month</small></div>
-      <p class="package-promise">One filming session. A month of content.</p>
-      <div class="best-for">Included</div>
-      <ul class="package-list"><li>Monthly filming, up to 3 hours</li><li>6 edited videos/month</li><li>Monthly content strategy &amp; scripts</li><li>Subtitles &amp; branded text</li><li>Content calendar</li><li>1 revision round/video</li></ul>
-      <p class="package-note">Initial three-month commitment.</p>
-      <a class="package-link" href="#checkup" data-pricing-package="Monthly Video Partner">Discuss Monthly Video<span aria-hidden="true">→</span></a>
-    </article></div><p class="pricing-footnote">US filming in eligible areas. Additional travel, locations, and social publishing are separate.</p>
-      </div>
-    </section>
-  <section class="section pricing pricing-other" id="pricing-other" aria-labelledby="pricing-other-heading">
-    <div class="container">
-      <span class="pricing-legacy-anchor" id="additional-services" aria-hidden="true"></span><span class="pricing-legacy-anchor" id="one-time-pricing" aria-hidden="true"></span>
-      <div class="section-head"><div><div class="eyebrow">OTHER CREATIVE &amp; DIGITAL SERVICES</div><h3 class="h2" id="pricing-other-heading">More Ways to Grow.</h3></div><p class="lead">Beyond video, we help strengthen how your business looks, connects, and shows up online.</p></div>
-      <div class="pricing-accordions"><details class="pricing-service-accordion" id="pricing-social" name="pricing-services" open>
-      <summary class="pricing-service-summary"><span class="package-name">Social Media Management</span><span class="pricing-summary-price">From $490/month</span></summary>
-      <section class="pricing-service-detail" aria-labelledby="heading-pricing-social">
-        <div class="eyebrow">SOCIAL MEDIA MANAGEMENT</div><h3 class="h2" id="heading-pricing-social">Stay Active. Stay Visible.</h3><p class="lead">Planned content and publishing for Instagram and Facebook.</p>
-        <div class="pricing-grid pricing-grid--social"><article class="price-card" id="package-social-presence" aria-labelledby="name-social-presence">
-
-      <h4 class="package-name" id="name-social-presence">Social Presence</h4>
-      <p class="package-outcome">Best for: Keeping your social accounts consistently active.</p>
-      <div class="price"><strong>$490</strong><small>/month</small></div>
-
-      <div class="best-for">Included</div>
-      <ul class="package-list"><li>8 social posts/month</li><li>Monthly content calendar</li><li>Post design &amp; captions</li><li>Instagram &amp; Facebook publishing</li><li>Client-provided media</li></ul>
-
-      <a class="package-link" href="#checkup" data-pricing-package="Social Presence">Choose Social Presence<span aria-hidden="true">→</span></a>
-    </article>
-<article class="price-card" id="package-social-managed" aria-labelledby="name-social-managed">
-
-      <h4 class="package-name" id="name-social-managed">Social Managed</h4>
-      <p class="package-outcome">Best for: Ongoing content creation and publishing support.</p>
-      <div class="price"><strong>$890</strong><small>/month</small></div>
-
-      <div class="best-for">Included</div>
-      <ul class="package-list"><li>12 social posts/month</li><li>Up to 2 short video edits</li><li>Content planning &amp; captions</li><li>Instagram &amp; Facebook publishing</li><li>Monthly performance report</li></ul>
-      <p class="package-note">12 posts total, including up to 2 video edits.</p>
-      <a class="package-link" href="#checkup" data-pricing-package="Social Managed">Choose Social Managed<span aria-hidden="true">→</span></a>
-    </article></div><p class="pricing-footnote">Post counts are total unique posts, not per platform. Video edits use client-provided footage. Filming, advertising, and inbox management are separate.</p>
-      </section>
-    </details><details class="pricing-service-accordion" id="pricing-branding" name="pricing-services">
-      <summary class="pricing-service-summary"><span class="package-name">Branding &amp; Identity</span><span class="pricing-summary-price">From $349 one-time</span></summary>
-      <section class="pricing-service-detail" aria-labelledby="heading-pricing-branding">
-        <div class="eyebrow">BRANDING &amp; IDENTITY</div><h3 class="h2" id="heading-pricing-branding">Make Your Brand Memorable.</h3><p class="lead">A clear, consistent identity for your business.</p>
-        <div class="pricing-grid pricing-grid--social"><article class="price-card" id="package-brand-essentials" aria-labelledby="name-brand-essentials">
-
-      <h4 class="package-name" id="name-brand-essentials">Brand Essentials</h4>
-      <p class="package-outcome">Best for: Businesses that need a clear visual starting point.</p>
-      <div class="price"><strong>$349</strong><small>one-time</small></div>
-
-      <div class="best-for">Included</div>
-      <ul class="package-list"><li>1 logo design direction</li><li>Brand colors &amp; fonts</li><li>Business card design</li><li>Social profile graphics</li><li>Final brand files</li></ul>
-
-      <a class="package-link" href="#checkup" data-pricing-package="Brand Essentials">Explore Brand Essentials<span aria-hidden="true">→</span></a>
-    </article>
-<article class="price-card" id="package-brand-refresh" aria-labelledby="name-brand-refresh">
-
-      <h4 class="package-name" id="name-brand-refresh">Brand Refresh</h4>
-      <p class="package-outcome">Best for: Businesses updating their existing identity.</p>
-      <div class="price"><strong>$1,490</strong><small>one-time</small></div>
-
-      <div class="best-for">Included</div>
-      <ul class="package-list"><li>Brand review &amp; creative direction</li><li>Refined logo system</li><li>Brand colors &amp; typography</li><li>5 social templates</li><li>Mini brand guidelines</li></ul>
-
-      <a class="package-link" href="#checkup" data-pricing-package="Brand Refresh">Discuss a Brand Refresh<span aria-hidden="true">→</span></a>
-    </article></div><div class="price-callout"><p><strong>Full Brand Identity</strong><span>Custom Quote</span></p>
-          <a class="package-link" href="#checkup" data-pricing-package="Full Brand Identity">Discuss Your Brand<span aria-hidden="true">→</span></a></div>
-      </section>
-    </details><details class="pricing-service-accordion" id="pricing-websites" name="pricing-services">
-      <summary class="pricing-service-summary"><span class="package-name">Website Design</span><span class="pricing-summary-price">From $399 one-time</span></summary>
-      <section class="pricing-service-detail" aria-labelledby="heading-pricing-websites">
-        <div class="eyebrow">WEBSITE DESIGN</div><h3 class="h2" id="heading-pricing-websites">Make a Strong First Impression.</h3><p class="lead">A professional website that makes contacting you easy.</p>
-        <div class="pricing-grid pricing-grid--social"><article class="price-card" id="package-starter-website" aria-labelledby="name-starter-website">
-
-      <h4 class="package-name" id="name-starter-website">Starter Website</h4>
-      <p class="package-outcome">Best for: A simple first website for your business.</p>
-      <div class="price"><strong>$399</strong><small>one-time</small></div>
-
-      <div class="best-for">Included</div>
-      <ul class="package-list"><li>1 template-based website page</li><li>Up to 5 content sections</li><li>Mobile-friendly layout</li><li>Services &amp; business details</li><li>Contact / call buttons</li></ul>
-
-      <a class="package-link" href="#checkup" data-pricing-package="Starter Website">Discuss Your Starter Website<span aria-hidden="true">→</span></a>
-    </article>
-<article class="price-card" id="package-business-website" aria-labelledby="name-business-website">
-
-      <h4 class="package-name" id="name-business-website">Business Website</h4>
-      <p class="package-outcome">Best for: Businesses needing dedicated service and portfolio pages.</p>
-      <div class="price"><span class="price-prefix">From</span><strong>$2,490</strong><small>one-time</small></div>
-
-      <div class="best-for">Included</div>
-      <ul class="package-list"><li>Up to 5 website pages</li><li>Customized responsive design</li><li>Service &amp; portfolio sections</li><li>Contact / inquiry form</li><li>Basic on-page SEO &amp; launch testing</li></ul>
-
-      <a class="package-link" href="#checkup" data-pricing-package="Business Website">Discuss Your Business Website<span aria-hidden="true">→</span></a>
-    </article></div><div class="price-callout"><p><strong>Custom Website</strong><span>From $4,500</span></p>
-          <a class="package-link" href="#checkup" data-pricing-package="Custom Website">Discuss a Custom Website<span aria-hidden="true">→</span></a></div><p class="pricing-footnote">Domain, hosting, subscriptions, and advanced integrations are separate.</p>
-      </section>
-    </details><details class="pricing-service-accordion" id="pricing-google-ads" name="pricing-services">
-      <summary class="pricing-service-summary"><span class="package-name">Google Ads</span><span class="pricing-summary-price">From $850/month</span></summary>
-      <section class="pricing-service-detail" aria-labelledby="heading-pricing-google-ads">
-        <div class="eyebrow">GOOGLE ADS</div><h3 class="h2" id="heading-pricing-google-ads">Reach Customers Already Searching.</h3><p class="lead">Google Search campaigns with ongoing management.</p>
-        <div class="pricing-grid pricing-grid--single"><article class="price-card" id="package-google-ads-management" aria-labelledby="name-google-ads-management">
-
-      <h4 class="package-name" id="name-google-ads-management">Google Ads Management</h4>
-      <p class="package-outcome">Best for: Businesses ready to run Google Search campaigns.</p>
-      <div class="price"><span class="price-prefix">From</span><strong>$850</strong><small>/month</small></div>
-
-      <div class="best-for">Included</div>
-      <ul class="package-list"><li>Google Search campaign setup</li><li>Keyword targeting &amp; ad copy</li><li>Campaign monitoring</li><li>Monthly optimization</li><li>Performance reporting</li></ul>
-
-      <a class="package-link" href="#checkup" data-pricing-package="Google Ads Management">Discuss Google Ads<span aria-hidden="true">→</span></a>
-    </article></div><p class="pricing-footnote">Advertising spend is separate.</p>
-      </section>
-    </details><details class="pricing-service-accordion" id="pricing-local-seo" name="pricing-services">
-      <summary class="pricing-service-summary"><span class="package-name">Local SEO</span><span class="pricing-summary-price">From $650/month</span></summary>
-      <section class="pricing-service-detail" aria-labelledby="heading-pricing-local-seo">
-        <div class="eyebrow">LOCAL SEO</div><h3 class="h2" id="heading-pricing-local-seo">Help Local Customers Find You.</h3><p class="lead">Support for how your business appears in local search.</p>
-        <div class="pricing-grid pricing-grid--single"><article class="price-card" id="package-local-seo" aria-labelledby="name-local-seo">
-
-      <h4 class="package-name" id="name-local-seo">Local SEO</h4>
-      <p class="package-outcome">Best for: Improving your business’s local search presence.</p>
-      <div class="price"><span class="price-prefix">From</span><strong>$650</strong><small>/month</small></div>
-
-      <div class="best-for">Included</div>
-      <ul class="package-list"><li>Google Business Profile optimization</li><li>Local keyword research</li><li>Business information review</li><li>On-page SEO recommendations</li><li>Monthly visibility report</li></ul>
-
-      <a class="package-link" href="#checkup" data-pricing-package="Local SEO">Discuss Local SEO<span aria-hidden="true">→</span></a>
-    </article></div><p class="pricing-footnote">No guaranteed rankings. Major website changes are quoted separately.</p>
-      </section>
-    </details><details class="pricing-service-accordion" id="pricing-care" name="pricing-services">
-      <summary class="pricing-service-summary"><span class="package-name">Website Care</span><span class="pricing-summary-price">From $149/month</span></summary>
-      <section class="pricing-service-detail" aria-labelledby="heading-pricing-care">
-        <div class="eyebrow">WEBSITE CARE</div><h3 class="h2" id="heading-pricing-care">Keep Your Website Running Smoothly.</h3><p class="lead">Routine upkeep for an existing website.</p>
-        <div class="pricing-grid pricing-grid--single"><article class="price-card" id="package-website-care" aria-labelledby="name-website-care">
-
-      <h4 class="package-name" id="name-website-care">Website Care</h4>
-      <p class="package-outcome">Best for: Routine website upkeep and small updates.</p>
-      <div class="price"><span class="price-prefix">From</span><strong>$149</strong><small>/month</small></div>
-
-      <div class="best-for">Included</div>
-      <ul class="package-list"><li>Routine website updates</li><li>Security &amp; backup checks</li><li>Uptime monitoring</li><li>Minor text &amp; image updates</li><li>Monthly maintenance summary</li></ul>
-
-      <a class="package-link" href="#checkup" data-pricing-package="Website Care">Discuss Website Care<span aria-hidden="true">→</span></a>
-    </article></div><p class="pricing-footnote">Supported websites only. New pages, redesigns, and third-party fees are separate.</p>
-      </section>
-    </details><details class="pricing-service-accordion" id="pricing-launch" name="pricing-services">
-      <summary class="pricing-service-summary"><span class="package-name">Business Launch Kit</span><span class="pricing-summary-price">$699 one-time</span></summary>
-      <section class="pricing-service-detail" aria-labelledby="heading-pricing-launch">
-        <div class="eyebrow">BUSINESS LAUNCH KIT</div><h3 class="h2" id="heading-pricing-launch">Start With a Strong Foundation.</h3><p class="lead">Starter branding and a one-page website, designed together.</p>
-        <div class="pricing-grid pricing-grid--single"><article class="price-card" id="package-business-launch-kit" aria-labelledby="name-business-launch-kit">
-
-      <h4 class="package-name" id="name-business-launch-kit">Business Launch Kit</h4>
-      <p class="package-outcome">Best for: Building your starter brand and website together.</p>
-      <div class="price"><strong>$699</strong><small>one-time</small></div>
-
-      <div class="best-for">Included</div>
-      <ul class="package-list"><li>Brand Essentials package</li><li>1-page Starter Website</li><li>Matching brand colors &amp; fonts</li><li>Social profile graphics</li><li>Contact &amp; call buttons</li></ul>
-      <p class="package-note">Save $49 when bundled.</p>
-      <a class="package-link" href="#checkup" data-pricing-package="Business Launch Kit">Discuss Your Launch Kit<span aria-hidden="true">→</span></a>
-    </article></div><p class="pricing-footnote">This is a starter bundle, not a fully customized branding and website project.</p>
-      </section>
-    </details></div>
-    </div>
-  </section>
-  <section class="section pricing pricing-faq" aria-labelledby="pricing-faq-heading">
-    <div class="container"><div class="section-head"><div><div class="eyebrow">A FEW HELPFUL ANSWERS</div><h3 class="h2" id="pricing-faq-heading">Before We Start.</h3></div><p class="lead">Quick answers to common questions.</p></div><div class="pricing-faq-list"><details class="pricing-faq-item"><summary>What’s the difference between editing and production?</summary><p>With editing, you supply the footage. Production includes planning and on-site filming.</p></details>
-<details class="pricing-faq-item"><summary>Are services one-time or monthly?</summary><p>Choose a defined project or ongoing monthly support. Monthly Video Partner starts with a three-month commitment. The free checkup has no obligation to buy.</p></details>
-<details class="pricing-faq-item"><summary>Will you publish our social posts?</summary><p>Social Media Management includes Instagram and Facebook publishing. Publishing is separate from Video Editing and Video Production.</p></details>
-<details class="pricing-faq-item"><summary>Can we combine services?</summary><p>Yes. We can scope video, social media, branding, website, and digital marketing services together.</p></details>
-<details class="pricing-faq-item"><summary>Where is filming available?</summary><p>US filming is available in eligible areas. We confirm availability and any additional travel or location costs before booking.</p></details>
-<details class="pricing-faq-item"><summary>Is advertising spend included?</summary><p>No. Google Ads management fees and advertising spend are separate.</p></details></div></div>
-  </section>
-  <div class="section pricing pricing-final"><div class="container"><div class="pricing-final-band pricing-final-inner"><div><h3 class="h2">Not Sure Where to Start?</h3><p class="lead">Tell us about your business. We'll recommend the right services for your goals.</p></div><a class="btn btn-primary" href="#checkup">Let's Discuss Your Project</a></div></div></div>
 </section>
 
 
@@ -741,7 +591,7 @@ We help dental practices, med spas, and remodeling companies turn their expertis
       <div class="footer-links">
         <a href="#services">Services</a>
         <a href="work.html">Work</a>
-        <a href="#pricing">Pricing</a>
+        <a href="pricing.html">Pricing</a>
         <a href="#team">Home &amp; About</a>
         <a href="#checkup">Contact</a>
         <span>Remote team serving U.S. local businesses</span>
