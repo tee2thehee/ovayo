@@ -61,6 +61,13 @@
   position: absolute; top: 18px; right: 18px; background: var(--blue); color: var(--white);
   font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; padding: 5px 10px; border-radius: 999px;
 }
+.pp-badge-save { background: #e3f4e8; color: #17703a; }
+.pp-was { font-size: 18px; font-weight: 600; color: var(--muted); text-decoration: line-through; }
+.pp-per { margin: -4px 0 14px; font-size: 15px; font-weight: 600; }
+.pp-save { margin: -6px 0 14px; font-size: 15px; font-weight: 700; color: #17703a; }
+.pp-featured .pp-was { color: rgba(255,255,255,.55); }
+.pp-featured .pp-save { color: #F2D58A; font-size: 17px; font-weight: 800; }
+.pp-featured .pp-badge-save { background: var(--blue); color: var(--white); }
 .pp-foot { margin-top: 24px; font-size: 13px; color: var(--muted); max-width: 760px; }
 
 .pp-faq { padding: 64px 0 24px; }
